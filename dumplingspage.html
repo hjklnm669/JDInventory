@@ -88,7 +88,7 @@ function menuFunction() {
 
 }
 function myFunction() {
-	document.getElementById("myInput").value = "";
+	document.getElementById("myInput").value = "陳主任您好，麻煩幫我送:\n\n";
 	//document.getElementById("myInput").rows = 4;
 	
 	for (i = 0; i<inventoryData.length; i++){
@@ -112,6 +112,10 @@ function myFunction() {
 		//document.getElementById("myInput").value += i;
 	}
 	document.getElementById("myInput").value += add;
+	if (add != ''){
+		document.getElementById("myInput").value += "\n";
+	}
+	document.getElementById("myInput").value += "\n感謝";
 	
 }
 function selectall() {
